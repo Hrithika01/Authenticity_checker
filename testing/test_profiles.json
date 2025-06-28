@@ -1,0 +1,347 @@
+[
+  {
+    "user_id": "stu 1",
+    "profile_data": {
+      "headline": "AI enthusiast and campus influencer",
+      "bio": "Final year student passionate about machine learning, blockchain, and full-stack development."
+    },
+    "expected_output": {
+      "user_id": "stu 1",
+      "authenticity_score": 0.0204,
+      "verdict": "likely_fabricated",
+      "reason": "Content shows signs of fabrication or exaggeration. Suspicious terms include: enthusiast, influencer, and, stack, development, student. Low readability score (10.82), indicating unusual phrasing.",
+      "flagged_fields": [
+        "headline",
+        "bio"
+      ]
+    }
+  },
+
+
+
+  {
+    "user_id": "stu 2",
+    "profile_data": {
+      "headline": "Sociology student at DU",
+      "bio": "Researching urban migration patterns. Interned with DDA and presented findings at a youth policy summit."
+   
+      
+    },
+     "expected_output": {
+  "user_id": "stu 2",
+  "authenticity_score": 0.0169,
+  "verdict": "likely_fabricated",
+  "reason": "Content shows signs of fabrication or exaggeration. Suspicious terms include: findings, summit, student, presented. Low readability score (32.45), indicating unusual phrasing.",
+  "flagged_fields": [
+    "headline",
+    "bio"
+  ]
+}
+
+},
+{
+    "user_id": "stu 3",
+    "profile_data": {
+      "headline": "ech Innovator | Passionate Problem Solver | Digital Leader",
+      "bio": "I have worked across several verticals in the technology space, bringing innovation and disruption wherever I go. My primary focus is creating cutting-edge solutions that push boundaries and redefine what’s possible. I always aim to deliver excellence with synergy and agility."
+   
+      
+    },
+    "expected_output":{
+  "user_id": "stu 3",
+  "authenticity_score": 0.1374,
+  "verdict": "likely_fabricated",
+  "reason": "Content shows signs of fabrication or exaggeration. Suspicious terms include: is, aim, worked. Low readability score (19.63), indicating unusual phrasing.",
+  "flagged_fields": [
+    "bio"
+  ]
+}
+    
+},
+{
+    "user_id": "stu 4",
+    "profile_data": {
+      "headline": "Technical Support Engineer | SaaS Products | Problem Solver",
+      "bio": "Hi, I’m Shruthi. I help users troubleshoot issues with our B2B SaaS product. It’s not just answering tickets—I try to understand the root cause, whether it's config, browser, or backend-related. I’ve worked with logs, REST APIs, and even suggested UX tweaks based on repeated support cases. Good support is half empathy, half sleuthing!"
+   
+      
+    },
+   "expected_output": {
+  "user_id": "stu 4",
+  "authenticity_score": 0.2748,
+  "verdict": "likely_fabricated",
+  "reason": "Content shows signs of fabrication or exaggeration. Suspicious terms include: APIs, is, users. Average readability (59.30).",
+  "flagged_fields": [
+    "bio"
+  ]
+}
+},
+{
+    "user_id": "stu 5",
+    "profile_data": {
+      "headline": "Mobile App Developer | Flutter | Building cross-platform stuff",
+      "bio": "Hey! I’m Kiran. I build Flutter apps that run smoothly on both Android and iOS. Recently shipped a mood tracker app and helped integrate Google Fit for a fitness tracker. Flutter’s been fun, especially with Riverpod for state management. Testing is still a pain point I’m working on."
+   
+      
+    },
+    "expected_output":  {
+  "user_id": "stu 5",
+  "authenticity_score": 0.0876,
+  "verdict": "likely_fabricated",
+  "reason": "Content shows signs of fabrication or exaggeration.",
+  "flagged_fields": []
+}
+},
+
+
+
+
+
+{
+    "user_id": "stu 6",
+    "profile_data": {
+    
+      "bio": "Curious learner."
+    },
+    "expected_output": {
+        
+     "detail": "Insufficient profile data: Only one of headline or bio is present, and partial profile fallback is disabled. Both fields are required for prediction."
+
+    }
+},
+  
+
+ {
+    "user_id": "student",
+    "profile_data": {
+      "headline": "Software engineering aspirant"
+    },
+    "expected_output": {
+    "detail": "Insufficient profile data: Only one of headline or bio is present, and partial profile fallback is disabled. Both fields are required for prediction."
+
+      
+    }
+  },
+  
+  
+  {
+    "user_id": "stu 7",
+    "profile_data": "Just a string instead of an object",
+    "expected_output": {
+      "detail": [
+        {
+          "type": "model_type",
+          "loc": [
+            "body",
+            "profile_data"
+          ],
+          "msg": "Input should be a valid dictionary or object",
+          "input": "Just a string instead of an object"
+        }
+      ]
+    }
+  },
+  {
+    "user_id": "stu 8",
+    "profile_data": {},
+    "expected_output": {
+      
+        
+  "detail": "Insufficient profile data: Both headline and bio are empty, and partial profile fallback is disabled."
+
+    
+    }
+  },
+
+
+
+
+{
+    "user_id": "stu 9",
+    "profile_data": {
+      "headline": "Full Stack Developer Intern at UIDAI and B.Tech CSE student. Skilled in Python, Go, and MERN stack. I enjoy solving problems and building tech projects. ",
+      "bio": "I’m a B.Tech CSE student at MGIT, Hyderabad, skilled in Python, Go, React.js, MySQL, and the MERN stack. As a Full Stack Developer Intern at UIDAI since January 2025, I contributed to the Aadhaar App’s Verifiable Credentials module. I have won Codeverse 2025 AI Hackathon and Hackwars 2024, and hold certifications in MongoDB and Data Science. Currently serving as Head of Public Relations at Idea Incubator MGIT, I’m actively seeking roles in Data Analysis, Data Specialization, or Software Engineering."
+   
+      
+    },
+
+
+    "expected_output": {
+  "user_id": "stu 9",
+  "authenticity_score": 0.8537,
+  "verdict": "authentic",
+  "reason": "Content appears genuine and original. Key authentic indicators: at, Aadhaar.",
+  "flagged_fields": []
+}
+
+},
+
+
+{
+    "user_id": "stu 10",
+    "profile_data": {
+      "headline": "Frontend Developer | React & TypeScript Enthusiast | UX Focused",
+      "bio": "Hey, I’m Anjali. I’ve been building interfaces for the past 3 years, mostly with React, TypeScript, and TailwindCSS. I like to keep things simple and user-focused—if it’s not intuitive, it’s not done yet. I worked on a product dashboard for a fintech startup where we brought down load time by 40%. Currently brushing up on accessibility standards and slowly getting into design systems."
+   
+      
+    },
+
+    "expected_output":{
+  "user_id": "stu 10",
+  "authenticity_score": 0.9297,
+  "verdict": "authentic",
+  "reason": "Content appears genuine and original. Key authentic indicators: getting, Hey, design, brushing, not.",
+  "flagged_fields": []
+}
+},
+{
+    "user_id": "stu 11",
+    "profile_data": {
+      "headline": "Junior Web Dev | HTML/CSS/React | Always Debugging",
+      "bio": "Hey, I’m Manu. I mostly tweak front-end pages and fix CSS that someone else broke. Starting to get into React state stuff but hooks still confuse me. I pushed to prod once without a closing tag and learned why CI exists. Slowly getting there"
+   
+      
+    },
+    "expected_output":{
+  "user_id": "stu 11",
+  "authenticity_score": 0.948,
+  "verdict": "authentic",
+  "reason": "Content appears genuine and original. Key authentic indicators: Slowly, me, getting, and, Always.",
+  "flagged_fields": []
+}
+
+},
+
+{
+    "user_id": "stu 12",
+    "profile_data": {
+      "headline": "Data Science Intern | Pandas | Slightly Addicted to Notebooks",
+      "bio": "Hi! I’m Shruti. I mostly clean data and try to make it look pretty for our team. I’m working on a churn prediction model but it’s still overfitting. I just figured out what regularization is last week and now I use it everywhere. Still unsure if that’s good"
+   
+      
+    },
+    "expected_output":{
+  "user_id": "stu 12",
+  "authenticity_score": 0.9189,
+  "verdict": "authentic",
+  "reason": "Content appears genuine and original. Key authentic indicators: unsure, good, Pandas, pretty, Still.",
+  "flagged_fields": []
+}
+
+},
+{
+    "user_id": "stu 13",
+    "profile_data": {
+      "headline": "Analytics Beginner | Excel, Sheets & Headaches",
+      "bio": "I’m Meera. I make dashboards in Excel and Google Sheets. I just learned VLOOKUP and now I feel unstoppable. But pivot tables still scare me. I’m figuring out conditional formatting and how to make things actually readable"
+   
+      
+    },
+    "expected_output":{
+  "user_id": "stu 13",
+  "authenticity_score": 0.7931,
+  "verdict": "authentic",
+  "reason": "Content appears genuine and original. Key authentic indicators: me, still, But, Sheets, scare.",
+  "flagged_fields": []
+}
+},
+
+
+{
+    "user_id": "stu 14",
+    "profile_data": {
+      "headline": "Cloud Engineer Trainee | AWS | Deployment Pipelines",
+      "bio": "Hello! I’m Riya. I recently started working on cloud infrastructure tasks—mostly setting up EC2 instances, IAM roles, and trying to get CI/CD pipelines to behave. I’m more confident now with AWS basics, and learning Terraform to reduce those manual tasks. Broke prod once, but learned a ton from it!"
+   
+      
+    },
+    "expected_output":{
+  "user_id": "stu 14",
+  "authenticity_score": 0.611,
+  "verdict": "borderline",
+  "reason": "Authenticity is borderline. Potential suspicious terms: I, and, started. Presence of mixed signals, with key terms: learning, confident, now, more.",
+  "flagged_fields": [
+    "bio"
+  ]
+}
+
+
+
+},
+{
+    "user_id": "stu 15",
+    "profile_data": {
+      "headline": "AI Hobbyist | Chatbot Builder | Prompt Tweake",
+      "bio": "Name’s Nikhil. I’ve been playing with OpenAI APIs to build small bots that sort emails. Not sure if that’s AI but it feels cool. Still struggling to avoid prompt loops and understand token limits. But it responds most of the time"
+   
+      
+    },
+    "expected_output":{
+  "user_id": "stu 15",
+  "authenticity_score": 0.5864,
+  "verdict": "borderline",
+  "reason": "Authenticity is borderline. Potential suspicious terms: APIs, loops. Presence of mixed signals, with key terms: struggling, But, time, Still, sure.",
+  "flagged_fields": [
+    "bio"
+  ]
+}
+
+},
+{
+    "user_id": "stu 16",
+    "profile_data": {
+      "headline": "Content + SEO Intern | Blogs, Stats, and Guesswork",
+      "bio": "Hey, I’m Ankit. I write short blog posts for a tech startup. I stuff keywords (hopefully not too much) and check analytics. I’m still unsure what bounce rate means but I smile and nod when people ask"
+   
+      
+    },
+    "expected_output":{
+  "user_id": "stu 16",
+  "authenticity_score": 0.4459,
+  "verdict": "borderline",
+  "reason": "Authenticity is borderline. Potential suspicious terms: Intern, Blogs, Ankit. Presence of mixed signals, with key terms: smile, still, Hey, nod.",
+  "flagged_fields": [
+    "headline",
+    "bio"
+  ]
+}
+},
+{
+    "user_id": "stu 17",
+    "profile_data": {
+      "headline": "Tech Support Intern | Rebooter Extraordinaire",
+      "bio": "Hi I’m Arnav. I work in IT support and I mostly ask people if they restarted their system. I learned to troubleshoot printers and Wi-Fi but still forget which IP goes where. I document stuff now, so I don’t mess up again."
+   
+      
+    },
+    "expected_output":{
+  "user_id": "stu 17",
+  "authenticity_score": 0.5415,
+  "verdict": "borderline",
+  "reason": "Authenticity is borderline. Potential suspicious terms: Intern, IP. Presence of mixed signals, with key terms: learned, again, still, mostly.",
+  "flagged_fields": [
+    "headline",
+    "bio"
+  ]
+}
+},
+{
+    "user_id": "stu 18",
+    "profile_data": {
+      "headline": "Intern DevOps | YAML Struggler | Trying Not to Break Pipelines",
+      "bio": "I’m Arya. I write YAML configs and try to stop Jenkins from yelling at me. I deployed a staging environment once and the logs haven’t stopped since. But I’m finally understanding environment variables and why naming matters."
+   
+      
+    },
+    "expected_output":{
+  "user_id": "stu 18",
+  "authenticity_score": 0.6047,
+  "verdict": "borderline",
+  "reason": "Authenticity is borderline. Potential suspicious terms: Pipelines, DevOps, Intern. Presence of mixed signals, with key terms: finally, But, me.",
+  "flagged_fields": [
+    "headline"
+  ]
+}
+}
+
+]

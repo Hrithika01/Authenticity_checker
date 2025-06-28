@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+torch
+numpy
+scikit-learn
+transformers
+textstat
+lime
+joblib
